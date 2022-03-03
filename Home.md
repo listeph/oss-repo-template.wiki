@@ -1,1 +1,4 @@
 Welcome to the oss-repo-template wiki!
+
+## 2/28 Blog Entry
+This week, I read up on SAML documentation and the core concepts of identity and access management. I now better understand how when SAML is integrated into the RPI network, Submitty would be required to tie into this setup or risk losing its ability to operate outside the firewall. Next week, my plan is to research the use of SAML 2.0 SSO with Shibboleth (RPI) as the IdP and Submitty as the SP specifically. I'd like to set up a [Shibboleth SAML SP Demo](https://github.com/winstonhong/Shibboleth-SAML-IdP-and-SP), experimenting with replacing the SP side of the application with Submitty. I'd also like to research XML parser and SAML libraries available in PHP.
