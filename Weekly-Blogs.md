@@ -16,5 +16,3 @@ Spring break!
 ## Week 7 Entry: 4/4-4/11
 
 ## Week 8 Entry: 4/11-4/18
-
-## Week 9 Entry: 4/18-4/25
