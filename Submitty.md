@@ -8,7 +8,7 @@ Repo link [here](https://github.com/Submitty/Submitty) and it is under [BSD 3-Cl
 This semester, we plan on contributing to the Github issues list, but there won't be much overlap between the features worked on between members. Our main feature priorities as a team this semester are late days refactoring, Lichen plagiarism detection, course management CSV uploads, course materials debugging, and Docker setup scripts.
 
 ## Personal Semester Goals
-This semester for OSS, I plan on working to integrate SAML authentication support to Submitty. This is distinct from what I'm working on for RCOS, which is improving the CSV upload feature available for managing enrollment through the instructor UI as well as creating a new column in the database for tracking ungraded students. This is my 2-month plan as outlined by the anticipated workflow in Issue #7652
+This semester for OSS, I plan on working to integrate SAML authentication support to Submitty as well as creating a new column in the database for tracking ungraded students. This is distinct from what I'm working on for RCOS, which is improving the CSV upload feature available for managing enrollment through the instructor UI. This is my 2-month plan as outlined by the anticipated workflow in Issue #7652
 - Week 1: read up on Shibboleth and SAML documentation and core concepts
 - Week 4: set up an IdP instance in Vagrant
 - Week 7: get SAML authentication working on Submitty by creating a SamlAuthentication class under site/app/authentication, and creating an intermediate IdP endpoint during user login 
