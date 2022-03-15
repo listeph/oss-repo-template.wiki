@@ -1,2 +1,10 @@
 ## 2/21 - 2/28 Entry
-This week, I read up on SAML documentation and the core concepts of identity and access management. I now better understand how when SAML is integrated into the RPI network, Submitty would be required to tie into this setup or risk losing its ability to operate outside the firewall. Next week, my plan is to research the use of SAML 2.0 SSO with Shibboleth (RPI) as the IdP and Submitty as the SP specifically. I'd like to set up a [Shibboleth SAML SP Demo](https://github.com/winstonhong/Shibboleth-SAML-IdP-and-SP), experimenting with replacing the SP side of the application with Submitty. I'd also like to research XML parser and SAML libraries available in PHP.
+This week, I read up on SAML documentation and the core concepts of identity and access management, and I took some notes of my learning here [SAML-notes.pdf](https://github.com/listeph/oss-repo-template/files/8255699/SAML-notes.pdf). I now better understand how when SAML is integrated into the RPI network, Submitty would be required to tie into this setup or risk losing its ability to operate outside the firewall. Next week, my plan is to research the use of SAML 2.0 SSO with Shibboleth (RPI) as the IdP and Submitty as the SP specifically. I'd like to set up a [Shibboleth SAML SP Demo](https://github.com/winstonhong/Shibboleth-SAML-IdP-and-SP), experimenting with replacing the SP side of the application with Submitty. I'd also like to research XML parser and SAML libraries available in PHP.
+
+## 2/28 - 3/07 Entry
+Someone else on the team with more experience has actually started and made progress the issue [#7652](https://github.com/Submitty/Submitty/issues/7652) to integrate SAML 2.0 authentication support. As a result, I'm shifting my focus towards my stretch goal issue [#7474](https://github.com/Submitty/Submitty/issues/7474) which adds a column for registration type in the database `user` table. This will help Submitty manage ungraded students (such as students that are auditing or withdrawn from a course) on pages like Managing Enrollment, Rainbow Grades, and TA Grading Statistics. I have updated my main Wiki page to reflect this.
+
+## 3/07-3/14 Entry
+Spring break!
+
+## 3/14-3/21 Entry
