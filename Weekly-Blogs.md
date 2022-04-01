@@ -17,6 +17,9 @@ Spring break!
 ## Week 5 Entry: 3/21-3/28
 &nbsp; I have started using the new database column to display this `registration_type` column value under Manage Enrollment Instructor UI page (accessible from the sidebar). I'm still working on allowing the editing of this value under this panel, and will likely be ready to open a PR for this feature next week.
 
+## Lab 9 Checkpoint 0 Entry: 4/1
+&nbsp; There are real complications of Open Source Software that arise from needing to manage community rather than just the technical details. An example of this is the MongoDB Community Server license change from AGPLv3 to a new license type they created called a Server Side Public License (SSPL). The complications of this action are described in [Percona's article from 2018](https://www.percona.com/blog/2018/10/18/percona-statement-on-mongodb-community-server-license-change/#:~:text=MongoDB%2C%20Inc.%20announced%20it%20has%20elected%20to%20change,license%20better%20suited%20for%20the%20age%20of%20Software-as-a-Service.). The article states that although MongoDB Inc. is fully within their rights to change the license at any time, making the change effective immediately with their announcement does not give users enough time to review the use of a new license that is not approved as open source yet. A year later, Percona published [a new article](https://www.percona.com/blog/2020/06/16/why-is-mongodbs-sspl-bad-for-you/) going as far as calling MongoDB a "reluctant open source company" for choosing a more restrictive GPL license AGPLv3 in the first place. Percona highlights that other companies are moving away from GPL / copyleft licenses to more permissive ones. This article doesn't agree with MongoDB's new SSPL license either, which requires anyone who wants to offer MongoDB as a DBaaS to either release all surrounding infrastructure as SSPL or get a commercial license from MongoDB.
+
 ## Week 6 Entry: 3/28-4/4
 
 ## Week 7 Entry: 4/4-4/11
