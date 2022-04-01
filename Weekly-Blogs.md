@@ -9,7 +9,9 @@ Spring break!
 
 ## Week 4 Entry: 3/14-3/21
 &nbsp; I started looking into [database migrations on Submitty](https://submitty.org/developer/development_instructions/migrations). I learned that creation migration files for `course`, `master`, and `system` databases are different. Since we are just adding a column to track ungraded students for each class, I am just altering the `course` database. As a result I added an `up` migrator function that adds the `registration_type` column to the `users` if it does not already exist (in case the `up` function is called again after a `down`).
+
 &nbsp; In addition, since we currently only want to allow the values 'graded', 'audit', or 'withdrawn' for this column, I drop and re-add a `check_registration_type` constraint on each call to `up`.
+
 &nbsp; There is no corresponding logic in the `down` migrator function because it would not be desirable behavior to delete the column's data in case we want to return to this state in the future. The `down` function is only used to undo necessary changes to make earlier versions of Submitty work.
 
 ## Week 5 Entry: 3/21-3/28
