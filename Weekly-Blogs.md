@@ -24,7 +24,7 @@ Spring break!
 I have pushed a draft [PR #7808](https://github.com/Submitty/Submitty/pull/7808) that adds the new `registration_type` column to the course database's `users` table and allows for the editing of this value from the Managing Students page. The added column has a constraint for values such that it can either be 'graded' (default), 'audit', or 'withdrawn'. 
 Before I open this PR for review, I want to:
 - discuss with our PM Professor Cutler about the usage of this database column (is it only for rainbow grades + TA grading stats
-- discuss about the value of this column for graders (users with access level < 4) --> she suggested having a new value 'staff' but how does this tie into the usage of this column? How is this different from access level -- don't want the column functionalities to overlap
+- discuss about the value of this column for graders (users with access level < 4) since they are not graded regardless --> she suggested having a new value 'staff' but how does this tie into the usage of this column? How is this different from access level -- don't want the column functionalities to overlap
 - allow for the bulk assignment of this registration type for users through Managing Students CSV upload (+ default assign 'staff' (?) value for Managing Graders)
 
 ## Week 7 Entry: 4/4-4/11
