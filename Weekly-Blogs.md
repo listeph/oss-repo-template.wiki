@@ -33,7 +33,7 @@ After discussing with Professor Cutler, I have gotten answers to my questions fr
 
 > Keep it as separate (redundant) data.  We leave it to instructors how they want to manipulate and use the data values for people in their course.  I make a “staff” registration section, but not all instructors choose to do that.  Sometimes we remove a TA from our course (and they should lose access to confidential student info), but they might still have the “staff” registration bit.  I think we may also want empty string as a valid registration status.  I don’t think I can give you the perfect design now.  After we start using it we may add more or modify the options.
 
-Based on our discussion, I felt that the design makes sense that students will default to a 'graded' registration type while graders will default to a 'staff' registration type. In addition, the modal UI / CSV upload features for editing registration type should likewise only be for Manage Students (not Manage Graders).
+Based on our discussion, I felt that the design makes sense that there will be four `registration_type` values: 'graded', 'audit', 'withdrawn', and 'staff'. Students will default to a 'graded' registration type while graders will default to a 'staff' registration type. In addition, the modal UI / CSV upload features for editing registration type should likewise only be for Manage Students. Manage Graders will not display this column explicitly on the table since graders can only be assigned to 'staff'.
 
 ## Week 8 Entry: 4/11-4/18
 I have opened [PR #7808](https://github.com/Submitty/Submitty/pull/7808) for review which
