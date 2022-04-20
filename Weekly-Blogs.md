@@ -28,5 +28,10 @@ Before I open this PR for review, I want to:
 - allow for the bulk assignment of this registration type for users through Managing Students CSV upload (+ default assign 'staff' (?) value for Managing Graders)
 
 ## Week 7 Entry: 4/4-4/11
+I have opened [PR #7808](https://github.com/Submitty/Submitty/pull/7808) for review which
+- Adds a `registration_type` column to course_db's users table, which is constrained to values 'graded' (default), 'audit', 'withdrawn', and 'staff'
+- Displays new registration type value in Managing Students tab (Instructor UI). Registration type is not displayed for Managing Graders because they would all just be "staff". ![sample](https://user-images.githubusercontent.com/43322572/164316734-065976c5-4cb3-4c84-afb3-ba69fe690277.png)
+- Allows editing of registration type on edit student form. If the user's `group` is changed to be a grader or instructor, then the dropdown disappears because the registration type will default to 'staff'.  ![edit user form](https://user-images.githubusercontent.com/43322572/162062937-c6778187-9a43-4520-93d7-8fe4ad7de414.png)
+- Enables the bulk-upload of (optional) registration type column in Managing Students. If the column is left empty for a new user, the registration type will default to 'graded'. For the bulk-upload of Managing Graders, users are automatically defaulted to 'staff' registration type.
 
 ## Week 8 Entry: 4/11-4/18
