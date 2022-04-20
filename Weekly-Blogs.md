@@ -32,7 +32,8 @@ After discussing with Professor Cutler, I have gotten answers to my questions fr
 > My main purpose for adding this is rainbow grades.  We need the column in the database [focus on this for this PR], the data correctly inserted by the sysadmins registration import script, and then exported with “generate grade summaries” [if you can do this step too, that’d be great] and then I’ll tweak the rainbow grades code [last step, another PR]..
 
 > Keep it as separate (redundant) data.  We leave it to instructors how they want to manipulate and use the data values for people in their course.  I make a “staff” registration section, but not all instructors choose to do that.  Sometimes we remove a TA from our course (and they should lose access to confidential student info), but they might still have the “staff” registration bit.  I think we may also want empty string as a valid registration status.  I don’t think I can give you the perfect design now.  After we start using it we may add more or modify the options.
-Based on our discussion, I felt that the design makes sense that students will default to a 'graded' registration type while graders will default to a 'staff' registration type. In addition, the modal UI / CSV upload features for editing registration type should be 
+
+Based on our discussion, I felt that the design makes sense that students will default to a 'graded' registration type while graders will default to a 'staff' registration type. In addition, the modal UI / CSV upload features for editing registration type should likewise only be for Manage Students (not Manage Graders).
 
 ## Week 8 Entry: 4/11-4/18
 I have opened [PR #7808](https://github.com/Submitty/Submitty/pull/7808) for review which
